@@ -1,0 +1,10 @@
+A requirement without a reason is a guess. ✅
+
+Ask what problem it solves and who it helps before you document it.
+
+💬 What's your go-to "why" question?
+📌 Save this.
+
+➕ Follow for more Business Analysis tips.
+
+#BusinessAnalyst #Requirements #UserStories #Agile #BusinessAnalysis

@@ -1,0 +1,10 @@
+A feature that works but is slow, insecure or confusing is still a problem. ⚙️
+
+Cover both: what the system does and how well it does it.
+
+💬 What's the NFR people forget most?
+📌 Save this.
+
+➕ Follow for more Business Analysis tips.
+
+#BusinessAnalyst #NonFunctionalRequirements #Requirements #Agile #QA
